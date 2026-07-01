@@ -1,0 +1,9 @@
+# Ignore IDE configuration files
+.vscode/
+.idea/
+
+# Ignore Mac OS system files
+.DS_Store
+
+# (Optional) If you later use Composer, you would ignore vendor/
+# vendor/
